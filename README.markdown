@@ -357,7 +357,9 @@ Contribute
 Credits
 =======
 
-Datatrans is maintained by Simplificator GmbH (http://simplificator.com).
+Datatrans is maintained by Renuo AG (https://www.renuo.ch).
+
+The gem was originally created by Simplificator GmbH (http://simplificator.com).
 
 The initial development was sponsered by Evita AG and Limmex AG.
 

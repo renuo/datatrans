@@ -4,16 +4,21 @@ require "datatrans/version"
 Gem::Specification.new do |s|
   s.name = "datatrans"
   s.version = Datatrans::VERSION
-  s.authors = ["Tobias Miesel", "Thomas Maurer", "Corin Langosch", "Pascal Betz"]
-  s.email = ["info@simplificator.com"]
-  s.homepage = ""
+  s.authors = ["Renuo AG", "Tobias Miesel", "Thomas Maurer", "Corin Langosch", "Pascal Betz"]
+  s.email = ["info@renuo.ch"]
+  s.homepage = "https://www.renuo.ch"
   s.summary = "Datatrans Integration for Ruby on Rails"
   s.description = "Datatrans Integration for Ruby on Rails"
+  s.license = "MIT"
 
-  s.rubyforge_project = "datatrans"
+  s.metadata["homepage_uri"] = s.homepage
+  s.metadata["source_code_uri"] = "https://github.com/renuo/datatrans"
+  s.metadata["changelog_uri"] = "https://github.com/renuo/datatrans/blob/master/CHANGELOG.md"
+  s.metadata["rubygems_mfa_required"] = "true"
 
-  s.files = `git ls-files`.split("\n")
-  s.executables = `git ls-files -- bin/*`.split("\n").map { |f| File.basename(f) }
+  s.files = `git ls-files`.split("\n").reject do |f|
+    f.match(%r{\A(?:(?:bin|spec|gemfiles|\.github|\.semaphore)/|\.(?:git|rspec)|Appraisals|renovate\.json)})
+  end
   s.require_paths = ["lib"]
 
   s.required_ruby_version = ">= 2.6"
@@ -28,5 +33,4 @@ Gem::Specification.new do |s|
   s.add_development_dependency "appraisal"
   s.add_development_dependency "rake"
   s.add_development_dependency "rspec"
-  s.license = "MIT"
 end

@@ -3,3 +3,4 @@
 pkg/*
 gemfiles/*.lock
 coverage
+/vendor/bundle
