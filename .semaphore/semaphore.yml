@@ -14,7 +14,7 @@ global_job_config:
       - checkout --use-cache
       - sem-version ruby $(cat .ruby-version) -f
       - bundle config set path 'vendor/bundle'
-      - bundle install -j 4
+      - bundle install
 
 blocks:
   - name: linter
