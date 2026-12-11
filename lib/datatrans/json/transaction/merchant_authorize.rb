@@ -25,7 +25,7 @@ class Datatrans::JSON::Transaction
     end
 
     def request_body
-      auto_settle = params[:auto_settle].nil? ? true : params[:auto_settle]
+      auto_settle = params[:auto_settle].nil? || params[:auto_settle]
 
       body = {
         currency: params[:currency],
