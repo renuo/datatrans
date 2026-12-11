@@ -5,6 +5,10 @@ This project adheres to [Semantic Versioning](http://semver.org/).
 
 ## [Unreleased]
 
+### Removed
+
+* [BREAKING CHANGE] Dropped support for Ruby < 3.2 and Rails < 8.0
+
 ## 5.2.0 - 2024-01-31
 
 ### Added

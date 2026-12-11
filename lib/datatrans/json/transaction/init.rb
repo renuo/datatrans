@@ -25,7 +25,7 @@ class Datatrans::JSON::Transaction
     end
 
     def request_body
-      auto_settle = params[:auto_settle].nil? ? true : params[:auto_settle]
+      auto_settle = params[:auto_settle].nil? || params[:auto_settle]
 
       body = {
         currency: params[:currency],
@@ -55,7 +55,7 @@ class Datatrans::JSON::Transaction
   class AuthorizeResponse < InitResponse
     def initialize(datatrans, params)
       warn "[DEPRECATION] `Datatrans::JSON::Transaction::AuthorizeResponse` is deprecated.  Please use `Datatrans::JSON::Transaction::InitResponse` instead."
-      super(datatrans, params)
+      super
     end
   end
 end
